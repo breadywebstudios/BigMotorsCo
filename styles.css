@@ -1,6 +1,6 @@
 /* Big Motors Co. — collector-car catalog. Editorial marketplace (paper, ink, one red) with racing-game motion: start lights, speed streaks, scroll HUD, skewed blur-in reveals, slash-wipe photos, nitro buttons, car-select cards. */
 :root{
-  --paper:#f5f3ee;--card:#fff;--tint:#ebe8e1;--ink:#111214;--ink-2:#3a3d43;--mute:#6d7078;--rule:#dcd8cf;
+  --paper:#f5f3ee;--card:#fff;--tint:#ebe8e1;--ink:#111214;--ink-2:#3a3d43;--mute:#5f626a;--rule:#dcd8cf;
   --night:#0c0d0f;--graphite:#16181c;--steel:#2a2d33;--chrome:#eceef1;--ash:#9a9ea7;
   --red:#d3112b;--red-dk:#a50c21;--green:#22c55e;--amber:#b7791f;
   --f-display:"Archivo","Helvetica Neue",Arial,sans-serif;
@@ -223,7 +223,7 @@ footer .tagline span{color:var(--red)}
 footer .base{margin-top:48px;padding-top:20px;border-top:1px solid var(--steel);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ash)}
 footer .base a{text-decoration:none}
 footer .base a:hover{color:#fff}
-footer .base .admin-link{margin-left:14px;opacity:.45;transition:opacity .2s}
+footer .base .admin-link{margin-left:14px;opacity:.8;text-decoration:underline;transition:opacity .2s}
 footer .base .admin-link:hover{opacity:1}
 
 /* ---------- Car detail ---------- */
